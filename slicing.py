@@ -52,3 +52,87 @@ print(d2," : this is after extend")
 d2.append([23,"sailu","dhanu"])#if we give multiple elements it will return the list inside another list
 print("this is to check multiple elements by using append:", d2)
 
+#tuple
+t=(10)
+print(t)
+print(type(t)) #it will return int type
+
+#to return as tuple need to put ,
+t1=(34,)
+print(t1)
+print(type(t1))
+
+#set
+s={}
+print(s)
+print(type(s))
+
+s1=set()
+print(s1)
+print(type(s1))
+
+s2={2,3,1,1,4,"hi","hi","hello"}
+print(s2)# it will return the values by remvoing duplicates
+
+s3={23,45,21,21,"hepsi","elsie"}
+s4={34,65,"mary","hepsi"}
+print("union of sets:",s3|s4)# union returns all the unique elements from both sets
+print("intersection of sets:",s3 & s4) # intersection returns only the common elements from both the sets
+print("difference of sets:", s3-s4) #difference retruns elements present in the 1st set and but not present in the second set
+
+
+s5={"hepsi","apple","dhanu","potato","liki","beans"}
+print(s5)
+
+#dictionary
+student_details={
+    "Name" : "Hepsi" ,
+    "Age"  : 21 ,
+    "Roll number" : 3015,
+    "city" : "Tirupati"
+}
+print("this is a dictionary:",student_details)
+student_details["Height"] =5.6 # it will add as a new key and value because it is not existed in dict
+print("after adding height:",student_details)
+student_details["Name"]="chodi Hepsiba" # it will replace with exisiting value
+print("After changing the name:",student_details)
+print(student_details["Name"]) #it will retrive the particular key
+#deleting particular key
+del student_details["city"]
+print("after deleting a value in dict:",student_details)
+#length of the dict
+print("this is length of the dictionary:",len(student_details))
+
+# A program by using all datatypes-string,list,tuple,set,dict
+#string
+name="chodi Hepsiba"
+print(name," : this is a string")
+print(type(name))
+print(name.upper())
+print(" after uppercase",name)
+name1=name.replace("chodi Hepsiba", "chodi Sailu")
+print("after replacing:",name1)
+#list
+data=["apple","mango",23,"hyderabad",45.3]
+print(data)
+print(type(data))
+data.insert(1,23)
+print("after inserting : ",data)
+data.append(23)
+print("after adding a value:",data)
+data.extend([23,45,"Hepsi"])
+print("after extend:",data)
+data[1]="Elsie"
+print(data,"this is after adding ")
+#tuple
+data1=(23,"hepsibaa","dog",23,67,8+4j,)
+print(data1)
+print(type(data1))
+#set
+set1={23,45,"sailu"}
+set2={23,343,76.,"Hepsi"}
+print(set1,"this is set1")
+print(set2,"this is set 2")
+print("union",set1|set2)
+print("intersection:",set1&set2)
+print("difference:",set1-set2)
