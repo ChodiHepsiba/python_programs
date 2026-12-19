@@ -150,19 +150,20 @@
 #     print("Invalid Triangle")
 
 ##.42. Identify the type of triangle
-# a = int(input("Enter first side: "))
-# b = int(input("Enter second side: "))
-# c = int(input("Enter third side: "))
-# if a + b > c and a + c > b and b + c > a:
-#     if a == b and b == c:
-#         print("Equilateral Triangle")
-#     elif a == b or b == c or a == c:
-#         print("Isosceles Triangle")
+# a=int(input("enter first side:"))
+# b=int(input("enter second side:"))
+# c=int(input("enter third side:"))
+# if a+b> c and b+c > a and a+c >b: #valid triangle
+#     print("valid triangle")
+#     if a==b and a==c and b==c: #equilateral
+#         print("equilateral triangle")
+#     elif a==b or b==c or a==c:
+#         print("isoceles triangle")
 #     else:
-#         print("Scalene Triangle")
+#         print("scelene triangle")
 # else:
-#     print("Invalid Triangle")
-##43.Check whether a number is two-digit, three-digit or other
+#     print("invalid triangle")
+#43.Check whether a number is two-digit, three-digit or other
 # num = int(input("Enter a number: "))
 # num = abs(num)
 # if num >= 10 and num <= 99:
@@ -172,27 +173,37 @@
 # else:
 #     print("Other number")
 ##44.Electricity bill calculator
-units = int(input("Enter electricity units: "))
-if units < 0:
-    print("Invalid units")
-elif units <= 100:
-    bill = units * 2
-    print("Electricity Bill:", bill)
-elif units <= 200:
-    bill = (100 * 2) + (units - 100) * 3
-    print("Electricity Bill:", bill)
-else:
-    bill = (100 * 2) + (100 * 3) + (units - 200) * 5
-    print("Electricity Bill:", bill)
-##45.logn program
-username = input("Enter username: ")
-password = input("Enter password: ")
-correct_username = "hepsi"
-correct_password = "12345"
-if username == correct_username:
-    if password == correct_password:
-        print("Login Successful")
-    else:
-        print("Incorrect Password")
-else:
-    print("Incorrect Username")
+# units = int(input("Enter electricity units: "))
+# if units < 0:
+#     print("Invalid units")
+# elif units <= 100:
+#     bill = units * 2
+#     print("Electricity Bill:", bill)
+# elif units <= 200:
+#     bill = (100 * 2) + (units - 100) * 3
+#     print("Electricity Bill:", bill)
+# else:
+#     bill = (100 * 2) + (100 * 3) + (units - 200) * 5
+#     print("Electricity Bill:", bill)
+# ##45.logn program
+# username = input("Enter username: ")
+# password = input("Enter password: ")
+# correct_username = "hepsi"
+# correct_password = "12345"
+# if username == correct_username:
+#     if password == correct_password:
+#         print("Login Successful")
+#     else:
+#         print("Incorrect Password")
+# else:
+#     print("Incorrect Username")
+##level4-FOR LOOP (46-60)
+##46.Print numbers from 1 to 10.
+# for i in range(1,11):
+#     print(i)
+# n=int(input("enter the number:"))
+# for n in range(n):
+#     print(n)
+##47.Print numbers from 1 to 100.
+# for i in range(1,101):
+#     print(i,end =", ")
