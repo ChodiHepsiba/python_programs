@@ -410,9 +410,15 @@
 # print("Factorial:", fact)
 
 ##56.Count how many numbers between 1 and N are divisible by 3
-n=int(input("enter the number"))
-store=0
+# n=int(input("enter the number"))
+# store=0
+# for i in range(1,n+1):
+#     if i % 3==0:
+#         store=store+1
+# print("count",store)
+
+##58. Print the squares of numbers from 1 to N.
+n=5
 for i in range(1,n+1):
-    if i % 3==0:
-        store=store+1
-print("count",store)
+    square=n**2
+print(square)
