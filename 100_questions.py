@@ -437,3 +437,34 @@
 # for i in range(1,n+1):
 #     product=product*i
 # print(product)
+
+##while loop
+##61.Print numbers from 1 to 10 using a while loop.
+# i=1
+# while i <=10:
+#     print(i)
+#     i=i+1
+##62. Print numbers from 10 to 1 in reverse order
+# i=10
+# while i>=1:
+#     print(i)
+#     i=i-1
+##63. Find the sum of numbers from 1 to N using a while loop
+# n=int(input("enter the number:"))
+# i=1
+# sum=0
+# while i <=n:
+#     sum=sum+i
+#     i=i+1
+# print(sum)
+
+##64.number of digits in number
+# n=int(input("enter the number:"))
+# i=1
+# count=0
+# while n >0:
+#     n=n//10
+#     count=count+1
+# print(count)
+
+##65.find the sum of digits in a number
