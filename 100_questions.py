@@ -423,6 +423,11 @@
 #     square=n**2
 # print(square)
 
-n = int(input("Enter a number: "))
-for i in range(1, n + 1):
-    print(i, "square =", i * i)
+# n = int(input("Enter a number: "))
+# for i in range(1, n + 1):
+#     print(i, "square =", i * i)
+
+##59. Print the cubes of numbers from 1 to N
+n=6
+for i in range(1,n+1):
+    print(i,"cube =",i*i*i)
