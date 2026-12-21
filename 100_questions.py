@@ -403,8 +403,16 @@
 #         sum=sum+i
 # print(sum)
 ##55.factorial of a given numbr
-n = int(input("Enter a number: "))
-fact = 1
-for i in range(1, n + 1):
-    fact = fact * i
-print("Factorial:", fact)
+# n = int(input("Enter a number: "))
+# fact = 1
+# for i in range(1, n + 1):
+#     fact = fact * i
+# print("Factorial:", fact)
+
+##56.Count how many numbers between 1 and N are divisible by 3
+n=int(input("enter the number"))
+store=0
+for i in range(1,n+1):
+    if i % 3==0:
+        store=store+1
+print("count",store)
