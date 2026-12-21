@@ -418,7 +418,11 @@
 # print("count",store)
 
 ##58. Print the squares of numbers from 1 to N.
-n=5
-for i in range(1,n+1):
-    square=n**2
-print(square)
+# n=5
+# for i in range(1,n+1):
+#     square=n**2
+# print(square)
+
+n = int(input("Enter a number: "))
+for i in range(1, n + 1):
+    print(i, "square =", i * i)
