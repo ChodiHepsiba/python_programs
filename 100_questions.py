@@ -375,3 +375,25 @@
 ##50.Print all odd numbers from 1 to 100
 # for i in range(1,100,2):
 #     print(i) 
+##51.Print the multiplication table of a given number.
+# number=int(input("enter the number:"))
+# for i in range(1,11):
+#     print(number,"*",i,"=",number*i)
+
+##52.sum of 1 to 100 number
+# n=int(input("enter the number:"))
+# sum=0
+# for i in range(1,n+1):
+#     sum=sum+i
+# print(sum)
+
+##53.sum of even numbers
+# n=100
+# sum=0
+# for i in range(1,n+1):
+#     if n%2==0:
+#         sum=sum+i
+# print(sum)
+
+##54.sum off odd numbers
+
