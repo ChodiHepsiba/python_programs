@@ -468,3 +468,10 @@
 # print(count)
 
 ##65.find the sum of digits in a number
+number=int(input("enter the number:"))
+sum=0
+while number >0:
+    digits=number % 10
+    sum=sum+digits
+    number=number // 10
+print("sum of digits of a number is:",sum)
