@@ -199,27 +199,50 @@
 
 
 ##assignment operators
-a=10
-print("a =",a)
+# a=10
+# print("a =",a)
 
-a += 5
-print("a +=",a)
+# a += 5
+# print("a +=",a)
 
-a -= 3
-print("a -=",a)
+# a -= 3
+# print("a -=",a)
 
-a *= 2
-print("the multiplication of a value after a -= value is:",a)
+# a *= 2
+# print("the multiplication of a value after a -= value is:",a)
 
-a /= 4
-print("the division of the value after multiplication:",a)
+# a /= 4
+# print("the division of the value after multiplication:",a)
 
-a //= 3
-print("floor division:",a)
+# a //= 3
+# print("floor division:",a)
 
-a %= 2
-print("remainder:",a)
+# a %= 2
+# print("remainder:",a)
 
+##logical operators
+# a=23
+# b=23
+# print("operator using and:",a>=b and a<=b)
+# print("operator using or:",a>=b)
 
+# a=25
+# b=23
+# print("operator using or:",a>=b or a<b)
 
+# a=23
+# a >= 23
+# print(not a)
+
+##identify operator
+# a="hepsi"
+# b="hepsiba"
+# print("a is b:",a is b)
+# print("a is not b:", a is not b)
+
+# ##membership
+# a="hepsi"
+# b="Chodi hepsi"
+# print("a in b :",a in b)
+# print("a not in b:", a not in b)
 
