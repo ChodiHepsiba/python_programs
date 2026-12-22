@@ -468,10 +468,19 @@
 # print(count)
 
 ##65.find the sum of digits in a number
-number=int(input("enter the number:"))
-sum=0
-while number >0:
-    digits=number % 10
-    sum=sum+digits
-    number=number // 10
-print("sum of digits of a number is:",sum)
+# number=int(input("enter the number:"))
+# sum=0
+# while number >0:
+#     digits=number % 10
+#     sum=sum+digits
+#     number=number // 10
+# print("sum of digits of a number is:",sum)
+
+##66. Find the product of digits of a given number
+n=int(input("enter the number:"))
+product=1
+while n > 0:
+    digit= n % 10
+    product=product*digit
+    n=n//10
+print("product of digits of a given number is:",product)
