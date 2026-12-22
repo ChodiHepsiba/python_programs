@@ -263,10 +263,12 @@
 # a=5
 # print(~a)
 
-a=5
-b=1
-print (a << b )
-print(a >> b)
+# a=5
+# b=1
+# print (a << b )
+# print(a >> b)
+
+
 
 
 
