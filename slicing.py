@@ -246,3 +246,28 @@
 # print("a in b :",a in b)
 # print("a not in b:", a not in b)
 
+##bitwise operator
+# a=5
+# b=3
+# print(a&b)
+# a=10
+# b=5
+# print("the value of a:",a)
+# print("the value of b is:",b)
+# print("a and b :", a&b)
+# print("a or b :", a | b)
+# print("a cap b :", a^b)
+# print("a not:", ~a)
+# print("left shift:",a << b)
+# print("right shift:", a>>b)
+# a=5
+# print(~a)
+
+a=5
+b=1
+print (a << b )
+print(a >> b)
+
+
+
+
