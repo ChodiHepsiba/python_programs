@@ -477,10 +477,32 @@
 # print("sum of digits of a number is:",sum)
 
 ##66. Find the product of digits of a given number
-n=int(input("enter the number:"))
-product=1
-while n > 0:
-    digit= n % 10
-    product=product*digit
+# n=int(input("enter the number:"))
+# product=1
+# while n > 0:
+#     digit= n % 10
+#     product=product*digit
+#     n=n//10
+# print("product of digits of a given number is:",product)
+
+##67.reverse a number
+# n=int(input("enter a number:"))
+# reverse=0
+# while n >0:
+#     digit=n%10
+#     reverse=reverse *10 +digit
+#     n=n//10
+# print("reversed a number:",reverse)
+
+##68.Check whether a number is a palindrome
+n=int(input("enter a number:"))
+reverse=0
+original=n
+while n>0:
+    digit=n%10
+    reverse=reverse*10+digit
     n=n//10
-print("product of digits of a given number is:",product)
+if reverse == original:
+    print("given number is palindrome")
+else:
+    print("not palindrome")
