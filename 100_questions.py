@@ -519,6 +519,7 @@
 #     print("Armstrong number")
 # else:
 #     print("Not an Armstrong number")
+#asking a user to enter a zero number 
 while True:
     n = int(input("Enter a number: "))
     if n == 0:
