@@ -495,14 +495,33 @@
 # print("reversed a number:",reverse)
 
 ##68.Check whether a number is a palindrome
-n=int(input("enter a number:"))
-reverse=0
-original=n
-while n>0:
-    digit=n%10
-    reverse=reverse*10+digit
-    n=n//10
-if reverse == original:
-    print("given number is palindrome")
-else:
-    print("not palindrome")
+# n=int(input("enter a number:"))
+# reverse=0
+# original=n
+# while n>0:
+#     digit=n%10
+#     reverse=reverse*10+digit
+#     n=n//10
+# if reverse == original:
+#     print("given number is palindrome")
+# else:
+#     print("not palindrome")
+
+# n = int(input("Enter a number: "))
+# original = n
+# total = 0
+# power = len(str(n))
+# while n > 0:
+#     digit = n % 10
+#     total = total + digit ** power
+#     n = n // 10
+# if original == total:
+#     print("Armstrong number")
+# else:
+#     print("Not an Armstrong number")
+while True:
+    n = int(input("Enter a number: "))
+    if n == 0:
+        print("Program stopped")
+        break
+    print("You entered:", n)
