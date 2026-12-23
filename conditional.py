@@ -36,12 +36,15 @@
 pin=1234
 Balance=10000
 enter_pin=int(input("enter your pin:"))
-required_amount=int(input("enter required money:"))
 if pin == enter_pin:
+    required_amount=int(input("enter required money:"))
     if required_amount <= Balance:
         print(" money is withdrawn ")
     else:
         print("insufficient balance")
-print("invalid pin")
+else:
+    print("invalid pin")
+
+
 
     
