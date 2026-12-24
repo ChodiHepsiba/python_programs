@@ -506,7 +506,7 @@
 #     print("given number is palindrome")
 # else:
 #     print("not palindrome")
-
+##69.armstrong
 # n = int(input("Enter a number: "))
 # original = n
 # total = 0
@@ -519,10 +519,25 @@
 #     print("Armstrong number")
 # else:
 #     print("Not an Armstrong number")
-#asking a user to enter a zero number 
-while True:
-    n = int(input("Enter a number: "))
-    if n == 0:
-        print("Program stopped")
-        break
-    print("You entered:", n)
+#70.asking a user to enter a number until they enter zero number 
+# while True:
+#     n = int(input("Enter a number: "))
+#     if n == 0:
+#         print("Program stopped")
+#         break
+#     print("You entered:", n)
+
+##71-80
+##71. Check whether a number is even or odd using a while loop
+number=int(input("enter a number:"))
+# while number>0:
+#     if number % 2 ==0:
+#         print("even")
+#     else:
+#         print("odd")
+#     break
+
+##72. Print all even numbers from 1 to N using a while loop
+n=int(input("enter a number:"))
+while n>0:
+    

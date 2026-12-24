@@ -26,25 +26,65 @@
 # else:
 #     print("Invalid")
 
-# marks=int(input("Enter your marks"))
-# if marks>=90 and marks<=100:
-#     print("GRADE S")
-# elif marks>79 and marks<=89:
-#     print(GRAED)
 
 #ATM PROGRAM
-pin=1234
-Balance=10000
-enter_pin=int(input("enter your pin:"))
-if pin == enter_pin:
-    required_amount=int(input("enter required money:"))
-    if required_amount <= Balance:
-        print(" money is withdrawn ")
-    else:
-        print("insufficient balance")
-else:
-    print("invalid pin")
+# pin=1234
+# Balance=10000
+# enter_pin=int(input("enter your pin:"))
+# if pin == enter_pin:
+#     required_amount=int(input("enter required money:"))
+#     if required_amount <= Balance:
+#         print(" money is withdrawn ")
+#     else:
+#         print("insufficient balance")
+# else:
+#     print("invalid pin")
 
-
-
+##for loops
+#syntax: for variable in range(sequence)
+     #statements
+# for a in range(1,11):
+#     print(a)
     
+# for i in range(1,101):
+#     print("hepsi")
+
+##while loop
+# i=1
+# while i >=50:
+#     print(i)
+#     i=i+1
+
+# i=1
+# while i <= 10:
+#     print(i)
+#     i=i+1 # or i+=1
+
+# i=1
+# while i <=100:
+#     print(i)
+#     i+=1
+
+##for loop
+# for n in range(0,100,2):
+#     print(n)
+
+#jumping statements
+# for a in range(1,10):
+#     if a==5:
+#      break
+#     print(a)
+
+# for a in range(1,10):
+#     if a==5:
+#      continue
+#     print(a)
+
+# for a in range(1,34):
+#     if a==23:
+#         break
+#     print(a)
+
+##pass
+for i in range(1,11):
+    pass

@@ -1,0 +1,55 @@
+# 50 Python interview coding questions
+# 1. Number-based programs
+#1.Write a program to check whether a number is even or odd.
+# number=int(input("enter a number:"))
+# if number % 2 ==0:
+#     print("even")
+# else:
+#     print("odd")
+##2.Find the largest of two numbers
+# a=int(input("enter first number"))
+# b=int(input("enter second number"))
+# if a >b:
+#     print("a is greater")
+# else:
+#     print("b is greater")
+
+##3.Find the largest of three numbers.
+# a=int(input("enter number 1:"))
+# b=int(input("enter number 2:"))
+# c=int(input("enter number 3:"))
+# if a>b and a >c:
+#     print("A is greater")
+# elif b>a and b >c:
+#     print("b is greater")
+# else:
+#     print("c is greater")
+
+##4.Check whether a number is positive, negative, or zero.
+# a=int(input("enter a number:"))
+# if a >0:
+#     print("positive")
+# elif a<0:
+#     print("negative")
+# else:
+#     print("zero")
+
+##5.Write a program to check whether a year is a leap year.
+# year = int(input("Enter year: "))
+# if year % 400 == 0:
+#     print(year, "is a leap year")
+# elif year % 100 == 0:
+#     print(year, "is not a leap year")
+# elif year % 4 == 0:
+#     print(year, "is a leap year")
+# else:
+#     print(year, "is not a leap year")
+
+##6.Find the sum of digits of a number.
+number=int(input("enter a number:"))
+sum=0
+while number>0:
+    digit=number % 10
+    sum=sum+digit
+    number=number //10
+print("the sum for given number is:",sum)
