@@ -55,8 +55,16 @@
 # print("the sum for given number is:",sum)
 
 ##Write a Python program to find the power of a number using recursion.
-def power(base, exponent):
-    if exponent == 0:
-        return 1
-    return base * power(base, exponent - 1)
-print(power(2, 5))
+# def power(base, exponent):
+#     if exponent == 0:
+#         return 1
+#     return base * power(base, exponent - 1)
+# print(power(2, 5))
+
+# Write a Python program to check whether two lists contain the same elements, regardless of order.
+list1 = [1, 2, 3, 4, 2]
+list2 = [4, 2, 3, 2, 1]
+if sorted(list1) == sorted(list2):
+    print("Lists contain the same elements")
+else:
+    print("Lists are different")
