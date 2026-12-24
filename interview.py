@@ -62,9 +62,19 @@
 # print(power(2, 5))
 
 # Write a Python program to check whether two lists contain the same elements, regardless of order.
-list1 = [1, 2, 3, 4, 2]
-list2 = [4, 2, 3, 2, 1]
-if sorted(list1) == sorted(list2):
-    print("Lists contain the same elements")
+# list1 = [1, 2, 3, 4, 2]
+# list2 = [4, 2, 3, 2, 1]
+# if sorted(list1) == sorted(list2):
+#     print("Lists contain the same elements")
+# else:
+#     print("Lists are different")
+
+# Write a Python program to find the intersection of two intervals.
+interval1 = [5, 12]
+interval2 = [8, 15]
+start = max(interval1[0], interval2[0])
+end = min(interval1[1], interval2[1])
+if start <= end:
+    print("Intersection:", [start, end])
 else:
-    print("Lists are different")
+    print("No intersection")
