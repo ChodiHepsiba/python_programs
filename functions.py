@@ -14,6 +14,11 @@
 #     print("this is a function") # function bosy
 # func() #function call
 #passing parameters and arguements
-def func(a,b,c):
-    print("this is a function",a,b,c)
+# def func(a,b,c):
+#     print("this is a function",a,b,c)
+# func(1,2,3)
+
+##orbitory argument(*)
+def func(*a):
+    print("this is a fucntion:",a)
 func(1,2,3)
