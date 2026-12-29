@@ -19,6 +19,11 @@
 # func(1,2,3)
 
 ##orbitory argument(*)
-def func(*a):
-    print("this is a fucntion:",a)
-func(1,2,3)
+# def func(*a):
+#     print("this is a fucntion:",a)
+# func(1,2,3)
+
+#keyword arguments
+def func(**a):
+    print("this is a func",a)
+func(a=1,b=2)
