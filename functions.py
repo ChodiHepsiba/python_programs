@@ -56,4 +56,60 @@
 # sms(10,20)
 
 
-##6.Create a function fun_1(num1, num2). Inside it, print only num1. Check: can we use num2 also inside?
+##
+# def calculate_total(*marks):
+#     return sum(marks)
+
+# def student_details(name, roll_no, max_marks=100, Python=0, Java=0, SQL=0, **kwargs):
+#     print("Student Name:", name)
+#     print("Roll Number:", roll_no)
+
+#     print("\nSubject Details:")
+#     print("Python:", Python)
+#     print("Java:", Java)
+#     print("SQL:", SQL)
+
+#     total = calculate_total(Python, Java, SQL)
+
+#     print("\nTotal Marks:", total)
+#     print("Maximum Marks:", max_marks)
+
+#     print("\nAdditional Details:")
+#     for key, value in kwargs.items():
+#         print(key.capitalize() + ":", value)
+
+# # Positional, Keyword, and **kwargs arguments
+# student_details(
+#     "Ravi", 101,
+#     Python=90, Java=85, SQL=80,
+#     college="ABC College",
+#     city="Hyderabad",
+#     course="B.Tech"
+# )
+
+# print(print())
+
+# a=10
+# def fun3():
+#     print(a)
+# fun3()
+# print(a)
+# def fun4():
+#     global a
+#     a=20
+#     print(a)
+# fun4()
+# print(a)#it will access the global variable
+
+# def fun2():
+#     global address
+#     address = "tirupati"
+#     print(address)
+# fun2()
+# print(address)
+
+b=30
+def add(a,d):
+    print(a+b)
+def sub(e,f):
+    print(e-f)
